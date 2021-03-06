@@ -8,22 +8,22 @@ Welcome to the Robinhood wiki!#
 * Users can sign up, sign in, log out
 * Restricts users of certain features unless they are logged in (placing trades, commenting on other trades, etc...)
 
-3. Dashboard and Portfolio/Profile
+3. Dashboard and Portfolio/Profile### 
 * Users have a private portfolio / dashboard that contains current trades, historical trades, total cash left (logged in) 
 * Users have a public profile to show their current trades (toggle features, (can be both public or private) user can choose option) (logged in) 
 * Ability to comment on trades (logged in) 
 * (without logged in) can other trades 
 
-4. Likes 
+4. Likes ### 
 * Users have the ability to like other trades / comments (logged in feature)
 * Displayed for each chirp (amount of likes)
 
-5. Searching Users Feature ( without logged in)
+5. Searching Users Feature ( without logged in)### 
 * Users can search for other users through text
 * Users can search for stocks through text
 * AutoFill Feature in down down list
 
-6. Ruby on Rails (backend)
+6. Ruby on Rails (backend)### 
 * Stores user information (portfolio / cash / historical, current trades)
 * Addon Features
  1. stock entry time
@@ -34,10 +34,10 @@ Welcome to the Robinhood wiki!#
  6. average wins / losses
  7. persist trading data from month to month
 
-7. watchlist of stocks
+7. watchlist of stocks### 
 
-8. stock detail such as volume , trading price , etc...
+8. stock detail such as volume , trading p### rice , etc...
 
-9. Production README
+9. Production README### 
 
 
