@@ -12,7 +12,7 @@
 * Users have a private portfolio / dashboard that contains current trades, historical trades, total cash left (logged in) 
 * Users have a public profile to show their current trades (toggle features, (can be both public or private) user can choose option) (logged in) 
 * Ability to comment on trades (logged in) 
-* (without logged in) can other trades 
+* can see other trades (without logged in) 
 
 ### 4. Likes 
 * Users have the ability to like other trades / comments (logged in feature)
