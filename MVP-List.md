@@ -24,7 +24,7 @@
 * AutoFill Feature in down down list
 
 ### 6. Ruby on Rails (backend) 
-* Stores user information (portfolio / cash / historical, current trades)
+* Stores user information (portfolio / cash(buying power) / historical, current trades)
 * Addon Features
  1. stock entry time
  2. ticker name
