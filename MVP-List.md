@@ -1,4 +1,4 @@
-Welcome to the Robinhood wiki!# 
+# Welcome to the Robinhood wiki!
 
 ## Robinhood, a Robinhood clone, is a social -- real time trading platform that allows users to quickly make trades and share results across the website. Your data can be parsed into results that can enhance your trading skills and results overtime!
 
