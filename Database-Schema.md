@@ -54,7 +54,7 @@ ______________________________________________________________________
 * public_dashboard has_one watchlist
 
 
-## watchlist 
+## watchlist(potential joins table)
 |column name|data type|details|
 |---|---|---|
 | id  | integer  | not null, primary key, indexed  |
