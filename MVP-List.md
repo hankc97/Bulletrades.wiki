@@ -16,7 +16,7 @@
 
 ### 4. Likes 
 * Users have the ability to like other trades / comments (logged in feature)
-* Displayed for each chirp (amount of likes)
+* Displayed for each like (amount of likes)
 
 ### 5. Searching Users Feature ( without logged in)
 * Users can search for other users through text
