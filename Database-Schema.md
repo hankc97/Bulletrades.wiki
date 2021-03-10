@@ -12,7 +12,7 @@ ______________________________________________________________________
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 * User has_one private_portfolio
-
+* User has_one public_portfolio
 
 ## private_portfolio
 |column name|data type|details|
@@ -52,7 +52,7 @@ ______________________________________________________________________
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 * public_dashboard has_one watchlist
-
+* public_dashboard belongs_to one user
 
 ## watchlist(potential joins table)
 |column name|data type|details|
