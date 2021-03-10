@@ -1,9 +1,11 @@
- > {
->   entities: {
->     users: {
->        1: {
->          id: 1,
->          username: "henry chop",
+{
+  entities: {
+     users: {
+        1: {
+          id: 1,
+          usern
+***
+ame: "henry chop",
        },
        2: {
          id: 2,
