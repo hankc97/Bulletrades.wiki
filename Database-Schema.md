@@ -13,14 +13,6 @@ ______________________________________________________________________
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-## portfolio (removed)
-|column name|data type|details|
-|---|---|---|
-| id  | integer  | not null, primary key, indexed  |
-| user_portfolio_id | integer| not null, indexed  |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  |
-
 ## stock
 |column name|data type|details|
 |---|---|---|
@@ -36,7 +28,7 @@ ______________________________________________________________________
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-##watchlist (joins table)
+## watchlist (joins table)
 |column name|data type|details|
 |---|---|---|
 | stock_id | integer | not null, indexed, unique |
@@ -63,6 +55,16 @@ ______________________________________________________________________
 | id  | integer  | not null, primary key, indexed  |
 | public_dashboard_comments_id | integer | not null, indexed |
 | user_comment | text | not null |
+
+
+## portfolio (removed)
+|column name|data type|details|
+|---|---|---|
+| id  | integer  | not null, primary key, indexed  |
+| user_portfolio_id | integer| not null, indexed  |
+| created_at  | datetime  | not null  |
+| updated_at  | datetime  | not null  |
+
 
 ## likes (bonus)
 |column name|data type|details|
