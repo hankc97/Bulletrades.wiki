@@ -5,33 +5,33 @@
         1: {
           id: 1,
           username: "henry chop",
-          buying_power: 25000, 
+          buyingPower: 25000, 
        },
      },
      stocks: {
        33: {
          id: 33,
-         ticker_symbol: "TSLA",
-         current_price: 670,
-         company_name: "Tesla LLC",
-         shares_purchased_user: 4,
-         todays_volume: 1100,
-         self_average_holding_cost: 670,
+         tickerSymbol: "TSLA",
+         currentPrice: 670,
+         companyName: "Tesla LLC",
+         sharesPurchasedUser: 4,
+         todaysVolume: 1100,
+         selfAverageHoldingCost: 670,
        },
       31: {
          id: 31,
-         ticker_symbol: "AAPL",
-         current_price: 300,
-         company_name: "Apple LLC",
-         shares_purchased_user: 2,
-         todays_volume: 1100,
-         self_average_holding_cost: 670,
+         tickerSymbol: "AAPL",
+         currentPrice: 300,
+         companyName: "Apple LLC",
+         sharesPurchasedUser: 2,
+         todaysVolume: 1100,
+         selfAverageHoldingCost: 670,
        }
      },
      watchlist: {
         25 : {
            id: 25,
-           user_watchlist_id: 1,
+           userWatchlistId: 1,
         }
      }
    },
@@ -43,6 +43,6 @@
      login: ["Incorrect username/password"],
      userLoginForm: ["user and password cannot be blank"],
    },
-   session: { currentUser_id: 1 }
+   session: { currentUserId: 1 }
  }
 ```
