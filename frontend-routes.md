@@ -4,12 +4,19 @@
   * SessionForm
 * /signup
   * SessionForm
-* /portfolio/:id
-  * PortfolioComponent
-  * Watchlist Component
-  * Stocks Component (owned stocks)
+* /portfolio
+  * Main left Portfolio component
+      * Contains Chart API
+      * Swiping feature for current news
+      * List of buttons that group stocks
+      * News API 
+  * /watchlist Watchlist Component 
+      * Overflow Scrolling feature
+      * Lists all stocks current user has added
+      * Ability to POST and DELETE watchlist stocks
   * Stock Chart Visual Component ( buying power / win (loss) percentage ) 
-* /stock/:id
-  * Current Position Component
+* /stocks/${stock}
+  * current stock price
   * Stock Information Component
   * Stock Chart Visual Component
+  * Ability to click on chart to open /stocks/${stock}/charts page for enhanced readability
