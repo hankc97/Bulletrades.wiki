@@ -4,17 +4,18 @@
         1: {
           id: 1,
           username: "henry chop",
+          buying_power: 25000, 
        },
        2: {
          id: 2,
-         body: "Yuki Jojo",
+         username: "Yuki Jojo",
+         buying_power: 25000, 
        }
      },
-     private_portfolio: {
+     portfolio: {
        11: {
          id: 11,
-         user_private_portfolio_id: 1,
-         buying_power: 25000,       
+         user_portfolio_id: 1,     
        },
      },
      stock: {
@@ -36,7 +37,7 @@
            public_dashboard_watchlist_id: 70,
         },
      },
-     public_dashboard: {
+     public_dashboard(bonus feature): {
         70 : {
            id: 70,
            user_public_dashboard_id: 1,
@@ -45,7 +46,7 @@
    },
    ui: {
      loading: true/false,
-     modal: true/false
+     modal: true/false (watchlist modal)
    },
    errors: {
      login: ["Incorrect username/password"],
