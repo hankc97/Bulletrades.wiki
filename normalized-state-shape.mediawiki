@@ -7,21 +7,23 @@
           username: "henry chop",
           buying_power: 25000, 
        },
-       2: {
-         id: 2,
-         username: "Yuki Jojo",
-         buying_power: 25000, 
-       }
      },
-     stock: {
+     stocks: {
        33: {
          id: 33,
-         stock_id: 11,
-         watchlist_id: 25,
          ticker_symbol: "TSLA",
          current_price: 670,
-         company_name: "Tesla",
-         shares_purchased: 4,
+         company_name: "Tesla LLC",
+         shares_purchased_user: 4,
+         todays_volume: 1100,
+         self_average_holding_cost: 670,
+       },
+      31: {
+         id: 31,
+         ticker_symbol: "AAPL",
+         current_price: 300,
+         company_name: "Apple LLC",
+         shares_purchased_user: 2,
          todays_volume: 1100,
          self_average_holding_cost: 670,
        }
@@ -29,7 +31,7 @@
      watchlist: {
         25 : {
            id: 25,
-           public_dashboard_watchlist_id: 70,
+           user_watchlist_id: 1,
         }
      }
    },
