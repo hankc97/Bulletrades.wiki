@@ -6,24 +6,23 @@
 
 ### 2. New user account creation, login, and demo login
 * Users can sign up, sign in, log out
-* Restricts users of certain features unless they are logged in (placing trades, commenting on other trades, etc...)
+* Restricts users of certain features unless they are logged in (placing trades, watchlist, etc...)
 
-### 3. Dashboard and Portfolio/Profile
-* Users have a private portfolio / dashboard that contains current trades, historical trades, total cash left (logged in) 
-* Users have a public profile to show their current trades (toggle features, (can be both public or private) user can choose option) (logged in) 
-* Ability to comment on trades (logged in) 
-* can see other trades (without logged in) 
+### 3. Portfolio
+* Users have a portfolio that contains current trades, historical trades, total cash left (logged in) 
+* Portfolio contains a sticky nav bar (different from navpage)
+* Watchlist container with overflow scrolling feature on the right hand side about 40% of screen
+* Main div component contains a chart, news, side scrolling feature and list of buttons that contains a group of stocks of the day from API
 
-### 4. Likes 
+### 4. Likes (bonus)
 * Users have the ability to like other trades / comments (logged in feature)
 * Displayed for each like (amount of likes)
 
-### 5. Searching Users Feature ( without logged in)
-* Users can search for other users through text
-* Users can search for stocks through text
+### 5. Searching Stock Feature
+* Users can search for stocks through search bar in navbar
 * AutoFill Feature in down down list
 
-### 6. Ruby on Rails (backend) 
+### 6. Additional functionality (bonus)
 * Stores user information (portfolio / cash(buying power) / historical, current trades)
 * Addon Features
  1. stock entry time
@@ -34,9 +33,8 @@
  6. average wins / losses
  7. persist trading data from month to month
 
-### 7. watchlist of stocks
 
-### 8. stock detail such as volume , trading price , etc...
+### 8. stock detail such as volume , trading price , etc... (bonus)
 
 ### 9. Production README
 
