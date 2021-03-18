@@ -15,7 +15,7 @@
       * Lists all stocks current user has added
       * Ability to POST and DELETE watchlist stocks
   * Stock Chart Visual Component ( buying power / win (loss) percentage ) 
-* /stocks/${stock}
+* /stocks/:stockSymbol
   * current stock price
   * Stock Information Component
   * Stock Chart Visual Component
