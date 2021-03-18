@@ -12,10 +12,7 @@
        33: {
          id: 33,
          tickerSymbol: "TSLA",
-         currentPrice: 670,
-         companyName: "Tesla LLC",
          sharesPurchasedUser: 4,
-         todaysVolume: 1100,
          selfAverageHoldingCost: 670,
        },
       31: {
