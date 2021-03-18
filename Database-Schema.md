@@ -8,6 +8,7 @@ ______________________________________________________________________
 | username  | string  | not null, unique, indexed  |
 | password_digest  | string  | not null  |
 | session_token  | string  | not null, indexed, unique  |
+| buying_power  | integer  | not null  |
 | full_name  | string  | not null  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
@@ -16,8 +17,7 @@ ______________________________________________________________________
 |column name|data type|details|
 |---|---|---|
 | id  | integer  | not null, primary key, indexed  |
-| user_private_portfolio_id | integer| not null, indexed  |
-| buying_power  | integer  | not null  |
+| user_portfolio_id | integer| not null, indexed  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
@@ -25,7 +25,7 @@ ______________________________________________________________________
 |column name|data type|details|
 |---|---|---|
 | id  | integer  | not null, primary key, indexed  |
-| stock_id | integer | not null, indexed, unique |
+| current_user_id | integer | not null, indexed, unique |
 | watchlist_id | integer | not null, indexed, unique|
 | ticker_symbol | string | null null, unique, indexed |
 | current_price/market_value | integer | not null |
@@ -36,11 +36,16 @@ ______________________________________________________________________
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-## watchlist(potential joins table)
+##watchlist (joins table)
 |column name|data type|details|
 |---|---|---|
-| id  | integer  | not null, primary key, indexed  |
-| public_dashboard_watchlist_id| integer | not null, index , unique|
+| stock_id | integer | not null, indexed, unique |
+| watchlist_id | integer | not null, indexed, unique |
+
+## watchlist
+|column name|data type|details|
+|---|---|---|
+| id | integer | not null, index , unique|
 
 ## public_dashboard (potential joins table) (bonus)
 |column name|data type|details|
