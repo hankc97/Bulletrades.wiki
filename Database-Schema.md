@@ -13,7 +13,7 @@ ______________________________________________________________________
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-## portfolio
+## portfolio (removed)
 |column name|data type|details|
 |---|---|---|
 | id  | integer  | not null, primary key, indexed  |
